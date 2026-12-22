@@ -1,0 +1,22 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+*.tfstate
+*.tfstate.*
+.terraform/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Raw exports and local artifacts - review before adding
+*.pcap
+*.pcapng
+*.dump
+*.sql

@@ -1,0 +1,13 @@
+[
+  {"type": "Microsoft.Storage/storageAccounts", "name": "examplestorage",
+   "properties": {"allowBlobPublicAccess": false, "allowSharedKeyAccess": true,
+                  "supportsHttpsTrafficOnly": true, "minimumTlsVersion": "TLS1_2",
+                  "networkAcls": {"defaultAction": "Deny"}}},
+  {"type": "Microsoft.KeyVault/vaults", "name": "example-vault",
+   "properties": {"publicNetworkAccess": "Enabled", "enableRbacAuthorization": true}},
+  {"type": "Microsoft.Network/networkSecurityGroups", "name": "example-nsg",
+   "properties": {"securityRules": [
+     {"name": "ssh", "properties": {"direction": "Inbound", "access": "Allow", "protocol": "Tcp",
+      "sourceAddressPrefix": "203.0.113.10/32", "destinationPortRange": "22"}}]}},
+  {"type": "Microsoft.Resources/subscriptions/resourceGroups", "name": "example-rg", "tags": null}
+]
