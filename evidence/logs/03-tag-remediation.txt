@@ -1,0 +1,30 @@
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/virtualNetworks/vnet-security
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/networkSecurityGroups/nsg-security
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/publicIPAddresses/vm-security-enginePublicIP
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/networkInterfaces/vm-security-engineVMNic
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Compute/virtualMachines/vm-security-engine
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/RG-ADVANCED-SECURITY-LAB/providers/Microsoft.Compute/disks/vm-security-engine_OsDisk_1_81c6d873a1e74cf89902161cd44d9812
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.OperationalInsights/workspaces/law-security-1795502051
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.OperationsManagement/solutions/SecurityInsights(law-security-1795502051)
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/privateEndpoints/pe-storage
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/networkInterfaces/pe-storage.nic.00000000-0000-0000-0000-000000000075
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/storage-dns-link
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.KeyVault/vaults/kv-security-1795502051
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.CognitiveServices/accounts/ai-safety-1795502051
+SUCCESS
+Processing: /subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Insights/dataCollectionRules/dcr-ai-security
+SUCCESS

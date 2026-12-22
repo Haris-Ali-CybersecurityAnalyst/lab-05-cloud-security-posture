@@ -1,0 +1,30 @@
+=================================================================
+ENTERPRISE CLOUD SECURITY POSTURE ASSESSMENT
+=================================================================
+Timestamp: 2026-11-25T15:59:00.640118+00:00
+ResourcesInventoried: 20
+Checks: 33
+Passed: 26
+Failed: 5
+Unknown: 2
+CustomPassRatePercent: 83.87
+FailedBySeverity: {'MEDIUM': 1, 'LOW': 4}
+
+PRIORITIZED RISK REGISTER
+=================================================================
+[MEDIUM] AI-02 | ai-safety-1795502051 | Public network disabled
+  Remediation: Evaluate private access and application dependencies
+[LOW] GOV-01 | pe-keyvault | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | pe-keyvault.nic.00000000-0000-0000-0000-000000000077 | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | privatelink.vaultcore.azure.net | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | privatelink.vaultcore.azure.net/keyvault-dns-link | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+
+CONTROLS REQUIRING MANUAL VERIFICATION
+KV-03 | kv-security-1795502051 | Purge protection enabled
+AI-01 | ai-safety-1795502051 | Local API authentication disabled
+
+Security evidence exported successfully.

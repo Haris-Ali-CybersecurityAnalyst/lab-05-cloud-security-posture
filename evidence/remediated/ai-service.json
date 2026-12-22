@@ -1,0 +1,149 @@
+{
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.CognitiveServices/accounts/ai-safety-1795502051",
+  "identity": null,
+  "kind": "ContentSafety",
+  "location": "eastus",
+  "name": "ai-safety-1795502051",
+  "properties": {
+    "abusePenalty": null,
+    "allowProjectManagement": false,
+    "allowedFqdnList": null,
+    "amlWorkspace": null,
+    "apiProperties": null,
+    "associatedProjects": null,
+    "callRateLimit": {
+      "count": null,
+      "renewalPeriod": null,
+      "rules": [
+        {
+          "count": 10.0,
+          "dynamicThrottlingEnabled": true,
+          "key": "ContentSafety.GPTFeature",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "contentsafety/text:detectungroundedness*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 1.0,
+          "dynamicThrottlingEnabled": true,
+          "key": "ContentSafety.Provenance.Detect",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "contentsafety/provenance:detect*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 5.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "ContentSafety.All",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "contentsafety/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 5.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "default",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        }
+      ]
+    },
+    "capabilities": [
+      {
+        "name": "VirtualNetworks",
+        "value": null
+      },
+      {
+        "name": "EnabledApimVnet",
+        "value": "true"
+      },
+      {
+        "name": "Container",
+        "value": "ContentSafety.TextAnalyze,ContentSafety.ImageAnalyze,ContentSafety.Jailbreak,ContentSafety.jailbreakanalyze,ContentSafety.jailbreakanalyzenew"
+      }
+    ],
+    "commitmentPlanAssociations": null,
+    "customSubDomainName": null,
+    "dateCreated": "2026-11-25T13:23:19.6093986Z",
+    "defaultProject": null,
+    "deletionDate": null,
+    "disableLocalAuth": null,
+    "dynamicThrottlingEnabled": null,
+    "encryption": null,
+    "endpoint": "https://ai-safety-1795502051-f6b70.cognitiveservices.azure.com/",
+    "endpoints": {
+      "Container": "https://ai-safety-1795502051-f6b70.cognitiveservices.azure.com/",
+      "Content Safety": "https://ai-safety-1795502051-f6b70.cognitiveservices.azure.com/"
+    },
+    "foundryAutoUpgrade": null,
+    "internalId": "f6b704bf2fcf47f8a6678bf57372a921",
+    "isMigrated": false,
+    "locations": null,
+    "migrationToken": null,
+    "networkAcls": null,
+    "networkInjections": null,
+    "privateEndpointConnections": [],
+    "provisioningState": "Succeeded",
+    "publicNetworkAccess": "Enabled",
+    "quotaLimit": {
+      "count": null,
+      "renewalPeriod": null,
+      "rules": [
+        {
+          "count": 5000.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "ContentSafety.All",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "contentsafety/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 2592000.0
+        }
+      ]
+    },
+    "raiMonitorConfig": null,
+    "restore": null,
+    "restrictOutboundNetworkAccess": null,
+    "scheduledPurgeDate": null,
+    "skuChangeInfo": null,
+    "storedCompletionsDisabled": null,
+    "userOwnedStorage": null
+  },
+  "resourceGroup": "rg-advanced-security-lab",
+  "sku": {
+    "capacity": null,
+    "family": null,
+    "name": "F0",
+    "size": null,
+    "tier": null
+  },
+  "tags": {
+    "Environment": "Lab",
+    "Project": "EnterpriseSecurityLab"
+  },
+  "type": "Microsoft.CognitiveServices/accounts"
+}

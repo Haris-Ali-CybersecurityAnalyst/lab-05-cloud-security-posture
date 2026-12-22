@@ -1,0 +1,10 @@
+ERROR: (Forbidden) Public network access is disabled and request is not from a trusted service nor via an approved private link.
+Caller: appid=00000000-0000-0000-0000-000000000078;oid=00000000-0000-0000-0000-000000000001;iss=https://sts.windows.net/00000000-0000-0000-0000-000000000073/
+Vault: kv-security-1795502051;location=eastus
+Code: Forbidden
+Message: Public network access is disabled and request is not from a trusted service nor via an approved private link.
+Caller: appid=00000000-0000-0000-0000-000000000078;oid=00000000-0000-0000-0000-000000000001;iss=https://sts.windows.net/00000000-0000-0000-0000-000000000073/
+Vault: kv-security-1795502051;location=eastus
+Inner error: {
+    "code": "ForbiddenByConnection"
+}

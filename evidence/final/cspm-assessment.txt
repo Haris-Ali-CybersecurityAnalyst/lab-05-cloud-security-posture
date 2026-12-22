@@ -1,0 +1,22 @@
+=================================================================
+ENTERPRISE CLOUD SECURITY POSTURE ASSESSMENT
+=================================================================
+Timestamp: 2026-11-25T16:04:10.242122+00:00
+ResourcesInventoried: 20
+Checks: 33
+Passed: 30
+Failed: 1
+Unknown: 2
+CustomPassRatePercent: 96.77
+FailedBySeverity: {'MEDIUM': 1}
+
+PRIORITIZED RISK REGISTER
+=================================================================
+[MEDIUM] AI-02 | ai-safety-1795502051 | Public network disabled
+  Remediation: Evaluate private access and application dependencies
+
+CONTROLS REQUIRING MANUAL VERIFICATION
+KV-03 | kv-security-1795502051 | Purge protection enabled
+AI-01 | ai-safety-1795502051 | Local API authentication disabled
+
+Security evidence exported successfully.

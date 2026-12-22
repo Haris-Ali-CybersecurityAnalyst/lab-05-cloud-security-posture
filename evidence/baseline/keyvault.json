@@ -1,0 +1,30 @@
+{
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.KeyVault/vaults/kv-security-1795502051",
+  "location": "eastus",
+  "name": "kv-security-1795502051",
+  "properties": {
+    "accessPolicies": [],
+    "createMode": null,
+    "enablePurgeProtection": null,
+    "enableRbacAuthorization": true,
+    "enableSoftDelete": true,
+    "enabledForDeployment": false,
+    "enabledForDiskEncryption": false,
+    "enabledForTemplateDeployment": false,
+    "hsmPoolResourceId": null,
+    "networkAcls": null,
+    "privateEndpointConnections": null,
+    "provisioningState": "Succeeded",
+    "publicNetworkAccess": "Enabled",
+    "sku": {
+      "family": "A",
+      "name": "standard"
+    },
+    "softDeleteRetentionInDays": 7,
+    "tenantId": "00000000-0000-0000-0000-000000000073",
+    "vaultUri": "https://kv-security-1795502051.vault.azure.net/"
+  },
+  "resourceGroup": "rg-advanced-security-lab",
+  "tags": {},
+  "type": "Microsoft.KeyVault/vaults"
+}

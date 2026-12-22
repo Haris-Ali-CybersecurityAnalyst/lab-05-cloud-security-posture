@@ -1,0 +1,30 @@
+Enable succeeded: 
+[stdout]
+KEY VAULT SECURITY ASSESSMENT
+Managed identity authentication: SUCCESS
+
+TEST 1: Authorized AI secret retrieval
+HTTP Status: 200
+Expected: 200
+Result: PASS
+
+TEST 2: Restricted finance secret retrieval
+HTTP Status: 403
+Expected: 403
+Result: PASS
+
+TEST 3: Unauthorized secret enumeration
+HTTP Status: 403
+Expected: 403
+Result: PASS
+
+TEST 4: Anonymous secret access
+HTTP Status: 401
+Expected: 401
+Result: PASS
+
+TOTAL TESTS: 4
+PASSED: 4
+FAILED: 0
+
+[stderr]

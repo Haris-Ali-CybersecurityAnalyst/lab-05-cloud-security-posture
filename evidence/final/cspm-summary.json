@@ -1,0 +1,12 @@
+{
+  "Timestamp": "2026-11-25T16:04:10.242122+00:00",
+  "ResourcesInventoried": 20,
+  "Checks": 33,
+  "Passed": 30,
+  "Failed": 1,
+  "Unknown": 2,
+  "CustomPassRatePercent": 96.77,
+  "FailedBySeverity": {
+    "MEDIUM": 1
+  }
+}

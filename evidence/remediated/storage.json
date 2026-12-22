@@ -1,0 +1,118 @@
+[
+  {
+    "accessTier": "Hot",
+    "accountMigrationInProgress": null,
+    "allowBlobPublicAccess": false,
+    "allowCrossTenantReplication": false,
+    "allowSharedKeyAccess": false,
+    "allowSharedKeyAccessForServices": null,
+    "allowedCopyScope": null,
+    "azureFilesIdentityBasedAuthentication": null,
+    "blobRestoreStatus": null,
+    "customDomain": null,
+    "dataCollaborationPolicyProperties": null,
+    "defaultToOAuthAuthentication": null,
+    "dnsEndpointType": null,
+    "dualStackEndpointPreference": null,
+    "enableExtendedGroups": null,
+    "enableHttpsTrafficOnly": true,
+    "enableNfsV3": null,
+    "encryption": {
+      "encryptionIdentity": null,
+      "keySource": "Microsoft.Storage",
+      "keyVaultProperties": null,
+      "requireInfrastructureEncryption": null,
+      "services": {
+        "blob": {
+          "enabled": true,
+          "keyType": "Account",
+          "lastEnabledTime": "2026-11-24T20:50:10.725159+00:00"
+        },
+        "file": {
+          "enabled": true,
+          "keyType": "Account",
+          "lastEnabledTime": "2026-11-24T20:50:10.725159+00:00"
+        },
+        "queue": null,
+        "table": null
+      }
+    },
+    "extendedLocation": null,
+    "failoverInProgress": null,
+    "geoPriorityReplicationStatus": null,
+    "geoReplicationStats": null,
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Storage/storageAccounts/sec1795502051",
+    "identity": null,
+    "immutableStorageWithVersioning": null,
+    "isHnsEnabled": null,
+    "isLocalUserEnabled": null,
+    "isSftpEnabled": null,
+    "isSkuConversionBlocked": null,
+    "keyPolicy": null,
+    "kind": "StorageV2",
+    "largeFileSharesState": null,
+    "lastGeoFailoverTime": null,
+    "location": "eastus",
+    "minimumTlsVersion": "TLS1_2",
+    "name": "sec1795502051",
+    "networkRuleSet": {
+      "bypass": "None",
+      "defaultAction": "Allow",
+      "ipRules": [],
+      "ipv6Rules": [],
+      "resourceAccessRules": null,
+      "virtualNetworkRules": []
+    },
+    "placement": null,
+    "primaryEndpoints": {
+      "blob": "https://sec1795502051.blob.core.windows.net/",
+      "dfs": "https://sec1795502051.dfs.core.windows.net/",
+      "file": "https://sec1795502051.file.core.windows.net/",
+      "internetEndpoints": null,
+      "ipv6Endpoints": null,
+      "microsoftEndpoints": null,
+      "queue": "https://sec1795502051.queue.core.windows.net/",
+      "table": "https://sec1795502051.table.core.windows.net/",
+      "web": "https://sec1795502051.z13.web.core.windows.net/"
+    },
+    "primaryLocation": "eastus",
+    "privateEndpointConnections": [
+      {
+        "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Storage/storageAccounts/sec1795502051/privateEndpointConnections/sec1795502051.00000000-0000-0000-0000-000000000076",
+        "name": "sec1795502051.00000000-0000-0000-0000-000000000076",
+        "privateEndpoint": {
+          "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/privateEndpoints/pe-storage",
+          "resourceGroup": "rg-advanced-security-lab"
+        },
+        "privateLinkServiceConnectionState": {
+          "actionRequired": "None",
+          "description": "Auto-Approved",
+          "status": "Approved"
+        },
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-advanced-security-lab",
+        "type": "Microsoft.Storage/storageAccounts/privateEndpointConnections"
+      }
+    ],
+    "provisioningState": "Succeeded",
+    "publicNetworkAccess": "Disabled",
+    "resourceGroup": "rg-advanced-security-lab",
+    "routingPreference": null,
+    "sasPolicy": null,
+    "secondaryEndpoints": null,
+    "secondaryLocation": null,
+    "sku": {
+      "name": "Standard_LRS",
+      "tier": "Standard"
+    },
+    "statusOfPrimary": "available",
+    "statusOfSecondary": null,
+    "storageAccountSkuConversionStatus": null,
+    "tags": {
+      "Environment": "Lab",
+      "Project": "EnterpriseSecurityLab"
+    },
+    "type": "Microsoft.Storage/storageAccounts",
+    "zones": null
+  }
+]

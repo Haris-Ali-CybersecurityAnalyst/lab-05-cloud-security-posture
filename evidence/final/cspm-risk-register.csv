@@ -1,0 +1,2 @@
+ControlID,Resource,Control,Status,Severity,Domain,Observed,Remediation
+AI-02,ai-safety-1795502051,Public network disabled,FAIL,MEDIUM,NS,Enabled,Evaluate private access and application dependencies

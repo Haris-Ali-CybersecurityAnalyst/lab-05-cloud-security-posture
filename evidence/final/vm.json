@@ -1,0 +1,79 @@
+{
+  "hardwareProfile": {
+    "vmSize": "Standard_D4s_v4"
+  },
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Compute/virtualMachines/vm-security-engine",
+  "identity": {
+    "principalId": "00000000-0000-0000-0000-000000000074",
+    "tenantId": "00000000-0000-0000-0000-000000000073",
+    "type": "SystemAssigned"
+  },
+  "location": "eastus",
+  "name": "vm-security-engine",
+  "networkProfile": {
+    "networkInterfaces": [
+      {
+        "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/networkInterfaces/vm-security-engineVMNic",
+        "resourceGroup": "rg-advanced-security-lab"
+      }
+    ]
+  },
+  "osProfile": {
+    "adminUsername": "labadmin",
+    "allowExtensionOperations": true,
+    "computerName": "vm-security-engine",
+    "linuxConfiguration": {
+      "disablePasswordAuthentication": true,
+      "enableVMAgentPlatformUpdates": true,
+      "patchSettings": {
+        "assessmentMode": "ImageDefault",
+        "patchMode": "ImageDefault"
+      },
+      "provisionVMAgent": true,
+      "ssh": {
+        "publicKeys": [
+          {
+            "keyData": "ssh-rsa <public-key-removed>",
+            "path": "/home/labadmin/.ssh/authorized_keys"
+          }
+        ]
+      }
+    },
+    "requireGuestProvisionSignal": true,
+    "secrets": []
+  },
+  "provisioningState": "Succeeded",
+  "resourceGroup": "rg-advanced-security-lab",
+  "securityProfile": {
+    "securityType": "Standard"
+  },
+  "storageProfile": {
+    "dataDisks": [],
+    "diskControllerType": "SCSI",
+    "imageReference": {
+      "exactVersion": "24.04.202611170",
+      "offer": "ubuntu-24_04-lts",
+      "publisher": "Canonical",
+      "sku": "server",
+      "version": "latest"
+    },
+    "osDisk": {
+      "caching": "ReadWrite",
+      "createOption": "FromImage",
+      "deleteOption": "Detach",
+      "diskSizeGB": 64,
+      "managedDisk": {
+        "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Compute/disks/vm-security-engine_OsDisk_1_81c6d873a1e74cf89902161cd44d9812",
+        "resourceGroup": "rg-advanced-security-lab",
+        "storageAccountType": "StandardSSD_LRS"
+      },
+      "name": "vm-security-engine_OsDisk_1_81c6d873a1e74cf89902161cd44d9812",
+      "osType": "Linux"
+    }
+  },
+  "tags": {
+    "Environment": "Lab",
+    "Project": "EnterpriseSecurityLab"
+  },
+  "type": "Microsoft.Compute/virtualMachines"
+}

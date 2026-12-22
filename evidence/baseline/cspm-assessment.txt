@@ -1,0 +1,54 @@
+=================================================================
+ENTERPRISE CLOUD SECURITY POSTURE ASSESSMENT
+=================================================================
+Timestamp: 2026-11-25T15:46:33.220307+00:00
+ResourcesInventoried: 16
+Checks: 29
+Passed: 10
+Failed: 17
+Unknown: 2
+CustomPassRatePercent: 37.04
+FailedBySeverity: {'HIGH': 1, 'MEDIUM': 1, 'LOW': 15}
+
+PRIORITIZED RISK REGISTER
+=================================================================
+[HIGH] KV-02 | kv-security-1795502051 | Public network disabled
+  Remediation: Configure private connectivity before lockdown
+[MEDIUM] AI-02 | ai-safety-1795502051 | Public network disabled
+  Remediation: Evaluate private access and application dependencies
+[LOW] GOV-01 | vnet-security | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | nsg-security | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | vm-security-enginePublicIP | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | vm-security-engineVMNic | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | vm-security-engine | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | vm-security-engine_OsDisk_1_81c6d873a1e74cf89902161cd44d9812 | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | law-security-1795502051 | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | SecurityInsights(law-security-1795502051) | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | pe-storage | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | pe-storage.nic.00000000-0000-0000-0000-000000000075 | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | privatelink.blob.core.windows.net | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | privatelink.blob.core.windows.net/storage-dns-link | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | kv-security-1795502051 | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | ai-safety-1795502051 | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+[LOW] GOV-01 | dcr-ai-security | Required governance tags present
+  Remediation: Apply Project and Environment tags where supported
+
+CONTROLS REQUIRING MANUAL VERIFICATION
+KV-03 | kv-security-1795502051 | Purge protection enabled
+AI-01 | ai-safety-1795502051 | Local API authentication disabled
+
+Security evidence exported successfully.

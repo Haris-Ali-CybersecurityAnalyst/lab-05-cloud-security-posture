@@ -3,6 +3,7 @@ pythonpath = ["src"]
 
 [tool.ruff]
 line-length = 100
+extend-exclude = ["original"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]

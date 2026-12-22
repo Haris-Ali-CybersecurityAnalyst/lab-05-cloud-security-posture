@@ -1,0 +1,18 @@
+ControlID,Resource,Control,Status,Severity,Domain,Observed,Remediation
+KV-02,kv-security-1795502051,Public network disabled,FAIL,HIGH,NS,Enabled,Configure private connectivity before lockdown
+AI-02,ai-safety-1795502051,Public network disabled,FAIL,MEDIUM,NS,Enabled,Evaluate private access and application dependencies
+GOV-01,vnet-security,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,nsg-security,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,vm-security-enginePublicIP,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,vm-security-engineVMNic,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,vm-security-engine,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,vm-security-engine_OsDisk_1_81c6d873a1e74cf89902161cd44d9812,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,law-security-1795502051,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,SecurityInsights(law-security-1795502051),Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,pe-storage,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,pe-storage.nic.00000000-0000-0000-0000-000000000075,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,privatelink.blob.core.windows.net,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,privatelink.blob.core.windows.net/storage-dns-link,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,kv-security-1795502051,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,ai-safety-1795502051,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,dcr-ai-security,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported

@@ -1,0 +1,48 @@
+{
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.KeyVault/vaults/kv-security-1795502051",
+  "location": "eastus",
+  "name": "kv-security-1795502051",
+  "properties": {
+    "accessPolicies": [],
+    "createMode": null,
+    "enablePurgeProtection": null,
+    "enableRbacAuthorization": true,
+    "enableSoftDelete": true,
+    "enabledForDeployment": false,
+    "enabledForDiskEncryption": false,
+    "enabledForTemplateDeployment": false,
+    "hsmPoolResourceId": null,
+    "networkAcls": null,
+    "privateEndpointConnections": [
+      {
+        "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.KeyVault/vaults/kv-security-1795502051/privateEndpointConnections/keyvault-private-connection",
+        "privateEndpoint": {
+          "id": "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.Network/privateEndpoints/pe-keyvault",
+          "resourceGroup": "rg-advanced-security-lab"
+        },
+        "privateLinkServiceConnectionState": {
+          "actionsRequired": "None",
+          "description": null,
+          "status": "Approved"
+        },
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-advanced-security-lab"
+      }
+    ],
+    "provisioningState": "Succeeded",
+    "publicNetworkAccess": "Disabled",
+    "sku": {
+      "family": "A",
+      "name": "standard"
+    },
+    "softDeleteRetentionInDays": 7,
+    "tenantId": "00000000-0000-0000-0000-000000000073",
+    "vaultUri": "https://kv-security-1795502051.vault.azure.net/"
+  },
+  "resourceGroup": "rg-advanced-security-lab",
+  "tags": {
+    "Environment": "Lab",
+    "Project": "EnterpriseSecurityLab"
+  },
+  "type": "Microsoft.KeyVault/vaults"
+}

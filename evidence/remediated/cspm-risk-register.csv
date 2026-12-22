@@ -1,0 +1,6 @@
+ControlID,Resource,Control,Status,Severity,Domain,Observed,Remediation
+AI-02,ai-safety-1795502051,Public network disabled,FAIL,MEDIUM,NS,Enabled,Evaluate private access and application dependencies
+GOV-01,pe-keyvault,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,pe-keyvault.nic.00000000-0000-0000-0000-000000000077,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,privatelink.vaultcore.azure.net,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported
+GOV-01,privatelink.vaultcore.azure.net/keyvault-dns-link,Required governance tags present,FAIL,LOW,AM,[],Apply Project and Environment tags where supported

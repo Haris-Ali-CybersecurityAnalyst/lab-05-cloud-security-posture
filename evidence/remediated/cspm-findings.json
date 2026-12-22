@@ -1,0 +1,380 @@
+[
+  {
+    "ControlID": "ST-01",
+    "Resource": "sec1795502051",
+    "Control": "Anonymous blob access disabled",
+    "Status": "PASS",
+    "Severity": "HIGH",
+    "Domain": "DP",
+    "Observed": false,
+    "Remediation": "Disable anonymous blob access"
+  },
+  {
+    "ControlID": "ST-02",
+    "Resource": "sec1795502051",
+    "Control": "Shared Key authentication disabled",
+    "Status": "PASS",
+    "Severity": "HIGH",
+    "Domain": "IM",
+    "Observed": false,
+    "Remediation": "Enforce Entra authentication"
+  },
+  {
+    "ControlID": "ST-03",
+    "Resource": "sec1795502051",
+    "Control": "HTTPS enforced",
+    "Status": "PASS",
+    "Severity": "HIGH",
+    "Domain": "DP",
+    "Observed": true,
+    "Remediation": "Require HTTPS"
+  },
+  {
+    "ControlID": "ST-05",
+    "Resource": "sec1795502051",
+    "Control": "Public network disabled",
+    "Status": "PASS",
+    "Severity": "HIGH",
+    "Domain": "NS",
+    "Observed": "Disabled",
+    "Remediation": "Use verified private connectivity"
+  },
+  {
+    "ControlID": "ST-04",
+    "Resource": "sec1795502051",
+    "Control": "Minimum TLS 1.2",
+    "Status": "PASS",
+    "Severity": "MEDIUM",
+    "Domain": "DP",
+    "Observed": "TLS1_2",
+    "Remediation": "Require TLS 1.2 or later"
+  },
+  {
+    "ControlID": "KV-01",
+    "Resource": "kv-security-1795502051",
+    "Control": "RBAC authorization enabled",
+    "Status": "PASS",
+    "Severity": "MEDIUM",
+    "Domain": "IM",
+    "Observed": true,
+    "Remediation": "Use Azure RBAC for secret authorization"
+  },
+  {
+    "ControlID": "KV-02",
+    "Resource": "kv-security-1795502051",
+    "Control": "Public network disabled",
+    "Status": "PASS",
+    "Severity": "HIGH",
+    "Domain": "NS",
+    "Observed": "Disabled",
+    "Remediation": "Configure private connectivity before lockdown"
+  },
+  {
+    "ControlID": "KV-03",
+    "Resource": "kv-security-1795502051",
+    "Control": "Purge protection enabled",
+    "Status": "UNKNOWN",
+    "Severity": "MEDIUM",
+    "Domain": "DP",
+    "Observed": null,
+    "Remediation": "Evaluate purge protection and retention requirements"
+  },
+  {
+    "ControlID": "VM-01",
+    "Resource": "vm-security-engine",
+    "Control": "Managed identity enabled",
+    "Status": "PASS",
+    "Severity": "MEDIUM",
+    "Domain": "IM",
+    "Observed": "SystemAssigned",
+    "Remediation": "Configure a least-privilege managed identity"
+  },
+  {
+    "ControlID": "VM-02",
+    "Resource": "vm-security-engine",
+    "Control": "SSH password authentication disabled",
+    "Status": "PASS",
+    "Severity": "HIGH",
+    "Domain": "IM",
+    "Observed": true,
+    "Remediation": "Use SSH keys and disable password authentication"
+  },
+  {
+    "ControlID": "NET-01",
+    "Resource": "nsg-security",
+    "Control": "No broad inbound SSH/RDP allow rules",
+    "Status": "PASS",
+    "Severity": "HIGH",
+    "Domain": "NS",
+    "Observed": [],
+    "Remediation": "Review rule priority and restrict management access"
+  },
+  {
+    "ControlID": "AI-01",
+    "Resource": "ai-safety-1795502051",
+    "Control": "Local API authentication disabled",
+    "Status": "UNKNOWN",
+    "Severity": "HIGH",
+    "Domain": "IM",
+    "Observed": null,
+    "Remediation": "Migrate to Entra authentication before disabling keys"
+  },
+  {
+    "ControlID": "AI-02",
+    "Resource": "ai-safety-1795502051",
+    "Control": "Public network disabled",
+    "Status": "FAIL",
+    "Severity": "MEDIUM",
+    "Domain": "NS",
+    "Observed": "Enabled",
+    "Remediation": "Evaluate private access and application dependencies"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "vnet-security",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "nsg-security",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "vm-security-enginePublicIP",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "vm-security-engineVMNic",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "vm-security-engine",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "vm-security-engine_OsDisk_1_81c6d873a1e74cf89902161cd44d9812",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "law-security-1795502051",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "SecurityInsights(law-security-1795502051)",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "sec1795502051",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "pe-storage",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "pe-storage.nic.00000000-0000-0000-0000-000000000075",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "privatelink.blob.core.windows.net",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "privatelink.blob.core.windows.net/storage-dns-link",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "kv-security-1795502051",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "ai-safety-1795502051",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "dcr-ai-security",
+    "Control": "Required governance tags present",
+    "Status": "PASS",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [
+      "Environment",
+      "Project"
+    ],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "pe-keyvault",
+    "Control": "Required governance tags present",
+    "Status": "FAIL",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "pe-keyvault.nic.00000000-0000-0000-0000-000000000077",
+    "Control": "Required governance tags present",
+    "Status": "FAIL",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "privatelink.vaultcore.azure.net",
+    "Control": "Required governance tags present",
+    "Status": "FAIL",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [],
+    "Remediation": "Apply Project and Environment tags where supported"
+  },
+  {
+    "ControlID": "GOV-01",
+    "Resource": "privatelink.vaultcore.azure.net/keyvault-dns-link",
+    "Control": "Required governance tags present",
+    "Status": "FAIL",
+    "Severity": "LOW",
+    "Domain": "AM",
+    "Observed": [],
+    "Remediation": "Apply Project and Environment tags where supported"
+  }
+]
